@@ -1,4 +1,5 @@
 import { MotionConfig } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { AntigravityBackdrop } from './components/FloatingElements';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
@@ -27,6 +28,7 @@ export function App() {
         </main>
         <Footer />
       </div>
+      <Analytics />
     </MotionConfig>
   );
 }
